@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+*.log
+tokens.json
+athena_tokens.json

@@ -1,0 +1,17 @@
+{
+  "patient": {
+    "medkazId": "2642",
+    "dateOfBirth": "2000-12-25"
+  },
+  "provider": {
+    "npi": "1104930353",
+    "gender": "F"
+  },
+  "visit": {
+    "visitDate": "2026-06-01"
+  },
+  "source": {
+    "ehrVendor": "athenahealth",
+    "deliveryMethod": "api_push_test"
+  }
+}
